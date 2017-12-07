@@ -1,5 +1,3 @@
 Welcome to the -QUSRJOBI-API wiki!
 
-![](https://github.com/nangs/-QUSRJOBI-API/blob/master/2017-12-07_111702.jpg)
-
-
+[https://www.ibm.com/support/knowledgecenter/en/ssw_ibm_i_73/apis/qusrjobi.htm#HDRJOBI6](https://www.ibm.com/support/knowledgecenter/en/ssw_ibm_i_73/apis/qusrjobi.htm#HDRJOBI6)
